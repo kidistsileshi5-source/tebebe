@@ -10,7 +10,7 @@ const doctors = {
         education: "Sample medical education information",
         description:
         "Provides general medical assessment, routine health examinations, preventive healthcare and referrals when specialized treatment is required.",
-        image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500"
+    
     },
 
     hana: {
@@ -20,7 +20,7 @@ const doctors = {
         education: "Sample medical education information",
         description:
         "Focuses on children's health, growth, development, childhood illnesses and preventive healthcare.",
-        image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500"
+        
     },
 
     dawit: {
@@ -30,7 +30,7 @@ const doctors = {
         education: "Sample medical education information",
         description:
         "Focuses on heart health, cardiovascular assessment and the management of heart-related conditions.",
-        image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=500"
+        
     },
 
     sara: {
@@ -40,7 +40,7 @@ const doctors = {
         education: "Sample medical education information",
         description:
         "Focuses on skin, hair and nail conditions, skin examinations and dermatological care.",
-        image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500"
+        
     }
 
 };
