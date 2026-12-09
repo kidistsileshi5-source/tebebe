@@ -11,16 +11,16 @@ const doctors = {
         description:
         "Provides general medical assessment, routine health examinations, preventive healthcare and referrals when specialized treatment is required.",
     
-    },
-
-    senayit: {
-        name: "Dr.senayit demise",
-        specialty: "Pediatrician",
-        experience: "Sample profile: 7 years",
-        education: "Sample medical education information",
-        description:
-        "Focuses on children's health, growth, development, childhood illnesses and preventive healthcare.",
+    
         
+    },
+    senayit: {
+        name: "Dr. senayit demise",
+        specialty:"pediatrician",
+        experience: "sample profile: 7 years",
+        education: "sample medical education information",
+        description:
+        "focuses on children's health, development and medical care",
     },
 
     dawit: {
