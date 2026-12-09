@@ -14,7 +14,7 @@ const doctors = {
     },
 
     hana: {
-        name: "Dr. Hana Bekele",
+        name: "Dr.senayit demise",
         specialty: "Pediatrician",
         experience: "Sample profile: 7 years",
         education: "Sample medical education information",
