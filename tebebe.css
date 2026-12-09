@@ -1,0 +1,272 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: white;
+    color: #222;
+}
+
+header {
+    background: #071d2b;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #27c5b8;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #27c5b8;
+}
+
+.hero {
+    min-height: 500px;
+    background: #071d2b;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 6%;
+    gap: 30px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    color: #27c5b8;
+    margin-bottom: 15px;
+}
+
+.hero-text h2 {
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+    max-width: 500px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.btn, button {
+    display: inline-block;
+    background: #13a99c;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px 3px;
+}
+
+.btn:hover, button:hover {
+    background: #087c75;
+}
+
+.second {
+    background: #34566a;
+}
+
+.section {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.section h1 {
+    font-size: 32px;
+    color: #087c75;
+    margin-bottom: 25px;
+}
+
+.section > p {
+    max-width: 850px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+.gray {
+    background: #eef4f6;
+}
+
+.statistics {
+    background: #13a99c;
+    color: white;
+    padding: 35px 5%;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 25px;
+}
+
+.statistics h2 {
+    font-size: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    color: #087c75;
+    margin: 10px 0;
+    font-size: 21px;
+}
+
+.card h3 {
+    color: #456;
+    margin-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+input, select, textarea {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 15px auto;
+    padding: 14px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #13a99c;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+form button {
+    min-width: 180px;
+}
+
+form label {
+    display: block;
+    max-width: 600px;
+    margin: 10px auto;
+    text-align: left;
+}
+
+#diseaseSearch {
+    max-width: 600px;
+}
+
+.intro {
+    color: #555;
+}
+
+.notice {
+    color: #555;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+#appointmentResult,
+#loginMessage,
+#consultResult {
+    color: #087c75;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+footer {
+    background: #071d2b;
+    color: white;
+    padding: 35px;
+    text-align: center;
+    line-height: 2;
+}
+
+@media(max-width: 800px) {
+
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 35px;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+}
